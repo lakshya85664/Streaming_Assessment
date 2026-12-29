@@ -1,0 +1,24 @@
+{
+  "run_id": "36e836b8b9104877bc72d6f6e9687ba2",
+  "kind": "guardrail_output_budget",
+  "status": "failed",
+  "ttft_ms": null,
+  "total_ms": 1.1448999866843224,
+  "events": [
+    {
+      "event": "model_start",
+      "elapsed_ms": 0.166,
+      "attempt": 1
+    },
+    {
+      "event": "model_error",
+      "elapsed_ms": 0.59,
+      "error": "ValueError"
+    },
+    {
+      "event": "failed",
+      "elapsed_ms": 0.789,
+      "reason": "Output token budget exceeded"
+    }
+  ]
+}

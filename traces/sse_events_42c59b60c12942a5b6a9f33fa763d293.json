@@ -1,0 +1,1076 @@
+{
+  "run_id": "42c59b60c12942a5b6a9f33fa763d293",
+  "kind": "sse_events",
+  "status": "completed",
+  "ttft_ms": 1377.9400000348687,
+  "total_ms": 3921.0885000647977,
+  "events": [
+    {
+      "event": "model_pipeline_start",
+      "elapsed_ms": 34.169,
+      "attempt": 1
+    },
+    {
+      "event": "on_retriever_start",
+      "elapsed_ms": 63.866,
+      "name": "notes_retriever",
+      "run_id": "01a2c143-cd82-7052-a7eb-029475cec7eb"
+    },
+    {
+      "event": "on_retriever_end",
+      "elapsed_ms": 66.294,
+      "name": "notes_retriever",
+      "run_id": "01a2c143-cd82-7052-a7eb-029475cec7eb"
+    },
+    {
+      "event": "on_tool_start",
+      "elapsed_ms": 70.584,
+      "name": "topic_details",
+      "run_id": "01a2c143-cd89-77b5-9f1f-47f384e6b051"
+    },
+    {
+      "event": "on_tool_end",
+      "elapsed_ms": 74.266,
+      "name": "topic_details",
+      "run_id": "01a2c143-cd89-77b5-9f1f-47f384e6b051"
+    },
+    {
+      "event": "on_chat_model_start",
+      "elapsed_ms": 83.014,
+      "name": "ChatOpenAI",
+      "run_id": "01a2c143-cd97-7790-90b2-a0f793b1de48"
+    },
+    {
+      "event": "first_token",
+      "elapsed_ms": 1377.955,
+      "ttft_ms": 1377.94
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1377.964,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1380.056,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1399.396,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1401.688,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1408.998,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1411.184,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1423.566,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1425.881,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1444.402,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1446.891,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1477.66,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1479.862,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1534.673,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1536.951,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1556.715,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1559.104,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1561.92,
+      "characters": 12
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1563.946,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1566.488,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1568.597,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1571.623,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1573.898,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1586.049,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1588.062,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1612.4,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1614.408,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1623.927,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1625.694,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1655.526,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1657.678,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1683.561,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1686.617,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1689.085,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1691.024,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1751.7,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1753.841,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1775.656,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1777.805,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1785.639,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1787.812,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1790.964,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1793.249,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1825.486,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1827.53,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1860.823,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1862.631,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1884.678,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1886.758,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1910.706,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1912.589,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1937.436,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1939.454,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1954.152,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1956.221,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1969.223,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1971.026,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1986.286,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 1988.236,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2022.903,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2040.493,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2046.375,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2048.904,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2094.031,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2096.078,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2098.772,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2101.098,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2223.634,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2225.637,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2236.173,
+      "characters": 12
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2238.114,
+      "characters": 13
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2242.887,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2244.743,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2247.993,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2249.831,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2256.438,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2258.245,
+      "characters": 13
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2281.962,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2284.028,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2304.123,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2306.351,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2309.525,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2311.417,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2342.975,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2345.016,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2363.045,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2364.906,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2391.012,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2392.978,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2404.664,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2407.128,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2415.646,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2417.491,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2447.269,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2449.161,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2467.277,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2469.445,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2520.132,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2521.98,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2563.008,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2565.302,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2568.368,
+      "characters": 2
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2570.223,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2586.844,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2589.0,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2610.458,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2612.308,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2669.848,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2672.069,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2706.154,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2708.012,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2767.06,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2769.8,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2788.212,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2790.618,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2797.985,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2800.528,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2803.532,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2805.506,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2829.129,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2831.151,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2841.13,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2843.591,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2847.978,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2849.779,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2857.439,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2860.474,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2865.495,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2867.997,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2886.235,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2888.806,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2895.881,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2897.889,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2931.94,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2933.82,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2952.097,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2953.987,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2956.675,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2958.572,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2967.249,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2969.135,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2980.541,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2982.663,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2984.916,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2986.74,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2990.45,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2992.465,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2994.78,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2996.806,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 2999.028,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3000.848,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3003.005,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3005.004,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3007.206,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3009.059,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3011.491,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3013.288,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3046.835,
+      "characters": 13
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3048.965,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3061.077,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3063.034,
+      "characters": 13
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3078.359,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3080.458,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3108.409,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3110.479,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3131.486,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3133.462,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3176.187,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3178.182,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3180.372,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3182.199,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3187.063,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3188.976,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3204.985,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3206.891,
+      "characters": 6
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3217.101,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3219.027,
+      "characters": 12
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3235.979,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3237.888,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3249.868,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3251.848,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3254.86,
+      "characters": 3
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3256.686,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3283.718,
+      "characters": 10
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3285.711,
+      "characters": 13
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3344.011,
+      "characters": 1
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3345.965,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3358.095,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3360.031,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3401.165,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3403.167,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3411.959,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3413.771,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3444.202,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3446.421,
+      "characters": 11
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3479.006,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3481.179,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3579.753,
+      "characters": 4
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3581.649,
+      "characters": 8
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3599.12,
+      "characters": 12
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3601.004,
+      "characters": 5
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3628.207,
+      "characters": 9
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3630.141,
+      "characters": 7
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 3905.939,
+      "characters": 1
+    },
+    {
+      "event": "on_chat_model_end",
+      "elapsed_ms": 3918.086,
+      "name": "ChatOpenAI",
+      "run_id": "01a2c143-cd97-7790-90b2-a0f793b1de48"
+    },
+    {
+      "event": "completed",
+      "elapsed_ms": 3920.814,
+      "output_tokens": 203,
+      "steps": 662
+    }
+  ]
+}

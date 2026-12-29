@@ -1,0 +1,210 @@
+Headers: {'date': 'Tue, 29 Dec 2026 10:06:09 GMT', 'server': 'uvicorn', 'cache-control': 'no-cache, no-transform', 'x-accel-buffering': 'no', 'x-run-id': '42c59b60c12942a5b6a9f33fa763d293', 'content-type': 'text/event-stream; charset=utf-8', 'transfer-encoding': 'chunked'}
+{'event': 'on_retriever_start', 'name': 'notes_retriever', 'run_id': '01a2c143-cd82-7052-a7eb-029475cec7eb'}
+{'event': 'on_retriever_end', 'name': 'notes_retriever', 'run_id': '01a2c143-cd82-7052-a7eb-029475cec7eb'}
+{'event': 'on_tool_start', 'name': 'topic_details', 'run_id': '01a2c143-cd89-77b5-9f1f-47f384e6b051'}
+{'event': 'on_tool_end', 'name': 'topic_details', 'run_id': '01a2c143-cd89-77b5-9f1f-47f384e6b051'}
+{'event': 'token', 'delta': 'Lang'}
+{'event': 'token', 'delta': 'Chain'}
+{'event': 'token', 'delta': ' streaming'}
+{'event': 'token', 'delta': ' refers'}
+{'event': 'token', 'delta': ' to'}
+{'event': 'token', 'delta': ' a'}
+{'event': 'token', 'delta': ' feature'}
+{'event': 'token', 'delta': ' within'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' Lang'}
+{'event': 'token', 'delta': 'Chain'}
+{'event': 'token', 'delta': ' framework'}
+{'event': 'token', 'delta': ' that'}
+{'event': 'token', 'delta': ' allows'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' incremental'}
+{'event': 'token', 'delta': ' delivery'}
+{'event': 'token', 'delta': ' of'}
+{'event': 'token', 'delta': ' text'}
+{'event': 'token', 'delta': ' responses'}
+{'event': 'token', 'delta': ' from'}
+{'event': 'token', 'delta': ' language'}
+{'event': 'token', 'delta': ' models'}
+{'event': 'token', 'delta': '.'}
+{'event': 'token', 'delta': ' Instead'}
+{'event': 'token', 'delta': ' of'}
+{'event': 'token', 'delta': ' waiting'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' entire'}
+{'event': 'token', 'delta': ' response'}
+{'event': 'token', 'delta': ' to'}
+{'event': 'token', 'delta': ' be'}
+{'event': 'token', 'delta': ' generated'}
+{'event': 'token', 'delta': ' before'}
+{'event': 'token', 'delta': ' receiving'}
+{'event': 'token', 'delta': ' any'}
+{'event': 'token', 'delta': ' output'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' streaming'}
+{'event': 'token', 'delta': ' enables'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' user'}
+{'event': 'token', 'delta': ' to'}
+{'event': 'token', 'delta': ' receive'}
+{'event': 'token', 'delta': ' portions'}
+{'event': 'token', 'delta': ' of'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' text'}
+{'event': 'token', 'delta': ' as'}
+{'event': 'token', 'delta': ' they'}
+{'event': 'token', 'delta': ' are'}
+{'event': 'token', 'delta': ' produced'}
+{'event': 'token', 'delta': '.'}
+{'event': 'token', 'delta': ' This'}
+{'event': 'token', 'delta': ' can'}
+{'event': 'token', 'delta': ' enhance'}
+{'event': 'token', 'delta': ' user'}
+{'event': 'token', 'delta': ' experience'}
+{'event': 'token', 'delta': ' by'}
+{'event': 'token', 'delta': ' providing'}
+{'event': 'token', 'delta': ' quicker'}
+{'event': 'token', 'delta': ' feedback'}
+{'event': 'token', 'delta': ' and'}
+{'event': 'token', 'delta': ' allowing'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' more'}
+{'event': 'token', 'delta': ' interactive'}
+{'event': 'token', 'delta': ' applications'}
+{'event': 'token', 'delta': '.\n\n'}
+{'event': 'token', 'delta': 'One'}
+{'event': 'token', 'delta': ' common'}
+{'event': 'token', 'delta': ' method'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' implementing'}
+{'event': 'token', 'delta': ' streaming'}
+{'event': 'token', 'delta': ' is'}
+{'event': 'token', 'delta': ' through'}
+{'event': 'token', 'delta': ' Server'}
+{'event': 'token', 'delta': '-S'}
+{'event': 'token', 'delta': 'ent'}
+{'event': 'token', 'delta': ' Events'}
+{'event': 'token', 'delta': ' ('}
+{'event': 'token', 'delta': 'S'}
+{'event': 'token', 'delta': 'SE'}
+{'event': 'token', 'delta': '),'}
+{'event': 'token', 'delta': ' which'}
+{'event': 'token', 'delta': ' is'}
+{'event': 'token', 'delta': ' a'}
+{'event': 'token', 'delta': ' standard'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' sending'}
+{'event': 'token', 'delta': ' real'}
+{'event': 'token', 'delta': '-time'}
+{'event': 'token', 'delta': ' updates'}
+{'event': 'token', 'delta': ' from'}
+{'event': 'token', 'delta': ' a'}
+{'event': 'token', 'delta': ' server'}
+{'event': 'token', 'delta': ' to'}
+{'event': 'token', 'delta': ' a'}
+{'event': 'token', 'delta': ' client'}
+{'event': 'token', 'delta': ' over'}
+{'event': 'token', 'delta': ' HTTP'}
+{'event': 'token', 'delta': '.'}
+{'event': 'token', 'delta': ' In'}
+{'event': 'token', 'delta': ' this'}
+{'event': 'token', 'delta': ' context'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' SSE'}
+{'event': 'token', 'delta': ' trans'}
+{'event': 'token', 'delta': 'mits'}
+{'event': 'token', 'delta': ' one'}
+{'event': 'token', 'delta': '-way'}
+{'event': 'token', 'delta': ' text'}
+{'event': 'token', 'delta': ' events'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' where'}
+{'event': 'token', 'delta': ' each'}
+{'event': 'token', 'delta': ' event'}
+{'event': 'token', 'delta': ' is'}
+{'event': 'token', 'delta': ' separated'}
+{'event': 'token', 'delta': ' by'}
+{'event': 'token', 'delta': ' blank'}
+{'event': 'token', 'delta': ' lines'}
+{'event': 'token', 'delta': '.'}
+{'event': 'token', 'delta': ' This'}
+{'event': 'token', 'delta': ' allows'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' client'}
+{'event': 'token', 'delta': ' to'}
+{'event': 'token', 'delta': ' process'}
+{'event': 'token', 'delta': ' and'}
+{'event': 'token', 'delta': ' display'}
+{'event': 'token', 'delta': ' parts'}
+{'event': 'token', 'delta': ' of'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' response'}
+{'event': 'token', 'delta': ' as'}
+{'event': 'token', 'delta': ' they'}
+{'event': 'token', 'delta': ' arrive'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' rather'}
+{'event': 'token', 'delta': ' than'}
+{'event': 'token', 'delta': ' waiting'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' complete'}
+{'event': 'token', 'delta': ' message'}
+{'event': 'token', 'delta': '.\n\n'}
+{'event': 'token', 'delta': 'Streaming'}
+{'event': 'token', 'delta': ' in'}
+{'event': 'token', 'delta': ' Lang'}
+{'event': 'token', 'delta': 'Chain'}
+{'event': 'token', 'delta': ' can'}
+{'event': 'token', 'delta': ' be'}
+{'event': 'token', 'delta': ' particularly'}
+{'event': 'token', 'delta': ' useful'}
+{'event': 'token', 'delta': ' for'}
+{'event': 'token', 'delta': ' applications'}
+{'event': 'token', 'delta': ' such'}
+{'event': 'token', 'delta': ' as'}
+{'event': 'token', 'delta': ' chat'}
+{'event': 'token', 'delta': 'bots'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' real'}
+{'event': 'token', 'delta': '-time'}
+{'event': 'token', 'delta': ' content'}
+{'event': 'token', 'delta': ' generation'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' or'}
+{'event': 'token', 'delta': ' any'}
+{'event': 'token', 'delta': ' scenario'}
+{'event': 'token', 'delta': ' where'}
+{'event': 'token', 'delta': ' timely'}
+{'event': 'token', 'delta': ' information'}
+{'event': 'token', 'delta': ' delivery'}
+{'event': 'token', 'delta': ' is'}
+{'event': 'token', 'delta': ' crucial'}
+{'event': 'token', 'delta': '.'}
+{'event': 'token', 'delta': ' By'}
+{'event': 'token', 'delta': ' leveraging'}
+{'event': 'token', 'delta': ' streaming'}
+{'event': 'token', 'delta': ' capabilities'}
+{'event': 'token', 'delta': ','}
+{'event': 'token', 'delta': ' developers'}
+{'event': 'token', 'delta': ' can'}
+{'event': 'token', 'delta': ' create'}
+{'event': 'token', 'delta': ' more'}
+{'event': 'token', 'delta': ' responsive'}
+{'event': 'token', 'delta': ' and'}
+{'event': 'token', 'delta': ' engaging'}
+{'event': 'token', 'delta': ' user'}
+{'event': 'token', 'delta': ' interfaces'}
+{'event': 'token', 'delta': ' that'}
+{'event': 'token', 'delta': ' enhance'}
+{'event': 'token', 'delta': ' the'}
+{'event': 'token', 'delta': ' overall'}
+{'event': 'token', 'delta': ' interaction'}
+{'event': 'token', 'delta': ' with'}
+{'event': 'token', 'delta': ' language'}
+{'event': 'token', 'delta': ' models'}
+{'event': 'token', 'delta': '.'}
+{'event': 'done', 'ttft_ms': 1377.9400000348687, 'run_id': '42c59b60c12942a5b6a9f33fa763d293'}
+SSE SUCCESS

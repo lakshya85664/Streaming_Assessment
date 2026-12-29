@@ -1,0 +1,467 @@
+INFO c1b2c0b6be064e99834bb9ede0adfd72 model_pipeline_start {'attempt': 1}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_retriever_start {'name': 'notes_retriever', 'run_id': '01a2c142-e763-740f-9ef1-b71435267750'}
+{"event": "on_retriever_start", "name": "notes_retriever", "run_id": "01a2c142-e763-740f-9ef1-b71435267750"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_retriever_end {'name': 'notes_retriever', 'run_id': '01a2c142-e763-740f-9ef1-b71435267750'}
+{"event": "on_retriever_end", "name": "notes_retriever", "run_id": "01a2c142-e763-740f-9ef1-b71435267750"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_tool_start {'name': 'topic_details', 'run_id': '01a2c142-e76b-74c1-9c94-f553d1f3d5c7'}
+{"event": "on_tool_start", "name": "topic_details", "run_id": "01a2c142-e76b-74c1-9c94-f553d1f3d5c7"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_tool_end {'name': 'topic_details', 'run_id': '01a2c142-e76b-74c1-9c94-f553d1f3d5c7'}
+{"event": "on_tool_end", "name": "topic_details", "run_id": "01a2c142-e76b-74c1-9c94-f553d1f3d5c7"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_chat_model_start {'name': 'ChatOpenAI', 'run_id': '01a2c142-e77c-70e2-bf26-5520122b5902'}
+INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO c1b2c0b6be064e99834bb9ede0adfd72 first_token {'ttft_ms': 9179.858}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": "Streaming"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " retrieval"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " and"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " Server"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": "-S"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": "ent"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " Events"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " ("}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "S"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": "SE"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ")"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " are"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 15}
+{"event": "token", "delta": " interconnected"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " concepts"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " realm"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " of"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " web"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " technologies"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " particularly"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " real"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": "-time"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " delivery"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": ".\n\n"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": "Streaming"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " refers"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " continuous"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " transmission"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " of"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " allowing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " for"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 12}
+{"event": "token", "delta": " incremental"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " updates"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " before"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " entire"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " response"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " is"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " ready"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " This"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " is"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " particularly"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " useful"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " applications"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " where"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " timely"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 12}
+{"event": "token", "delta": " information"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " is"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " crucial"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " such"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " as"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " live"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " sports"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " updates"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " or"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " news"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " feeds"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " Instead"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " of"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " waiting"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " for"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " a"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " complete"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " dataset"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " users"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " receive"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " chunks"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " enhancing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " user"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " experience"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " by"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " providing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " immediate"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " feedback"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": ".\n\n"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": "Retr"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": "ieval"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " this"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " context"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " involves"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " fetching"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " from"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " a"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " server"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " When"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " combined"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " with"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " streaming"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " it"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " allows"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " applications"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " request"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " and"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " receive"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 12}
+{"event": "token", "delta": " dynamically"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " adapting"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " user"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " interactions"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " or"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " changes"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " underlying"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " source"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": ".\n\n"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": "Server"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": "-S"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": "ent"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " Events"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " ("}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "S"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": "SE"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ")"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " are"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " a"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " specific"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " technology"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " used"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " for"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " streaming"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " over"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " HTTP"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " SSE"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " enables"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " servers"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " push"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " updates"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " clients"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " real"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": "-time"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " through"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 2}
+{"event": "token", "delta": " a"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " one"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": "-way"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 14}
+{"event": "token", "delta": " communication"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " channel"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " The"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " is"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " sent"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " as"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " text"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " events"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " which"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " are"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " separated"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " by"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " blank"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " lines"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " allowing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " clients"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " process"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " incoming"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " messages"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " as"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " they"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " arrive"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " without"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": " needing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " to"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " poll"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " the"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " server"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " repeatedly"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": ".\n\n"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": "Together"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " these"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 9}
+{"event": "token", "delta": " concepts"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 11}
+{"event": "token", "delta": " facilitate"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " efficient"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " real"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": "-time"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 5}
+{"event": "token", "delta": " data"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 14}
+{"event": "token", "delta": " communication"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 3}
+{"event": "token", "delta": " in"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 7}
+{"event": "token", "delta": " modern"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " web"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 13}
+{"event": "token", "delta": " applications"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": ","}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 10}
+{"event": "token", "delta": " enhancing"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 6}
+{"event": "token", "delta": " inter"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 8}
+{"event": "token", "delta": "activity"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 4}
+{"event": "token", "delta": " and"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 15}
+{"event": "token", "delta": " responsiveness"}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 token {'characters': 1}
+{"event": "token", "delta": "."}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 on_chat_model_end {'name': 'ChatOpenAI', 'run_id': '01a2c142-e77c-70e2-bf26-5520122b5902'}
+INFO c1b2c0b6be064e99834bb9ede0adfd72 completed {'output_tokens': 226, 'steps': 731}
+{"event": "done", "ttft_ms": 9179.857600014657, "run_id": "c1b2c0b6be064e99834bb9ede0adfd72"}

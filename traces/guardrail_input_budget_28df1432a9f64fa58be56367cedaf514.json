@@ -1,0 +1,14 @@
+{
+  "run_id": "28df1432a9f64fa58be56367cedaf514",
+  "kind": "guardrail_input_budget",
+  "status": "failed",
+  "ttft_ms": null,
+  "total_ms": 0.42799999937415123,
+  "events": [
+    {
+      "event": "failed",
+      "elapsed_ms": 0.032,
+      "reason": "Input token budget exceeded"
+    }
+  ]
+}

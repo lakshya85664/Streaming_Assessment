@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- E:\Tayana_Projects\Langchain_For_Agent_Engineering\Implement_Streaming_Assessment\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Implement_Streaming_Assessment
+plugins: anyio-4.16.0, langsmith-0.16.12
+collecting ... collected 16 items
+
+tests/test_streaming.py::TestStreaming::test_asgi_disconnect_cancels_upstream PASSED [  6%]
+tests/test_streaming.py::TestStreaming::test_benchmark PASSED            [ 12%]
+tests/test_streaming.py::TestStreaming::test_consumer_disconnect PASSED  [ 18%]
+tests/test_streaming.py::TestStreaming::test_error_after_first_token_no_retry PASSED [ 25%]
+tests/test_streaming.py::TestStreaming::test_event_output_failure PASSED [ 31%]
+tests/test_streaming.py::TestStreaming::test_event_stream PASSED         [ 37%]
+tests/test_streaming.py::TestStreaming::test_input_budget PASSED         [ 43%]
+tests/test_streaming.py::TestStreaming::test_invalid_benchmark PASSED    [ 50%]
+tests/test_streaming.py::TestStreaming::test_invalid_input PASSED        [ 56%]
+tests/test_streaming.py::TestStreaming::test_output_budget PASSED        [ 62%]
+tests/test_streaming.py::TestStreaming::test_quarantine PASSED           [ 68%]
+tests/test_streaming.py::TestStreaming::test_retry PASSED                [ 75%]
+tests/test_streaming.py::TestStreaming::test_sse_success_and_invalid_topic PASSED [ 81%]
+tests/test_streaming.py::TestStreaming::test_step_limit PASSED           [ 87%]
+tests/test_streaming.py::TestStreaming::test_timeout PASSED              [ 93%]
+tests/test_streaming.py::TestStreaming::test_token_success PASSED        [100%]
+
+============================= 16 passed in 1.61s ==============================

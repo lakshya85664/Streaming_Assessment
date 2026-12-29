@@ -1,0 +1,34 @@
+{
+  "run_id": "8c4d24c7d0e44cf2907607692647a47a",
+  "kind": "guardrail_step_limit",
+  "status": "failed",
+  "ttft_ms": 962.232599966228,
+  "total_ms": 963.219300028868,
+  "events": [
+    {
+      "event": "model_start",
+      "elapsed_ms": 961.584,
+      "attempt": 1
+    },
+    {
+      "event": "first_token",
+      "elapsed_ms": 962.246,
+      "ttft_ms": 962.233
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 962.551,
+      "characters": 1
+    },
+    {
+      "event": "model_error",
+      "elapsed_ms": 962.72,
+      "error": "ValueError"
+    },
+    {
+      "event": "failed",
+      "elapsed_ms": 962.858,
+      "reason": "Step limit exceeded"
+    }
+  ]
+}

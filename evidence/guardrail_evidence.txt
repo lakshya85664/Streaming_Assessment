@@ -1,0 +1,27 @@
+INFO 8c4d24c7d0e44cf2907607692647a47a model_start {'attempt': 1}
+INFO 8c4d24c7d0e44cf2907607692647a47a first_token {'ttft_ms': 962.233}
+INFO 8c4d24c7d0e44cf2907607692647a47a token {'characters': 1}
+INFO 8c4d24c7d0e44cf2907607692647a47a model_error {'error': 'ValueError'}
+INFO 8c4d24c7d0e44cf2907607692647a47a failed {'reason': 'Step limit exceeded'}
+INFO 28df1432a9f64fa58be56367cedaf514 failed {'reason': 'Input token budget exceeded'}
+INFO 36e836b8b9104877bc72d6f6e9687ba2 model_start {'attempt': 1}
+INFO 36e836b8b9104877bc72d6f6e9687ba2 model_error {'error': 'ValueError'}
+INFO 36e836b8b9104877bc72d6f6e9687ba2 failed {'reason': 'Output token budget exceeded'}
+INFO 0199cf3c53794aa8a40b018268642996 model_start {'attempt': 1}
+INFO 0199cf3c53794aa8a40b018268642996 model_error {'error': 'ValueError'}
+INFO 0199cf3c53794aa8a40b018268642996 failed {'reason': 'Quarantined: non-text model output'}
+INFO 34d8f3227b8b452bbcc472915e5896a1 model_start {'attempt': 1}
+INFO 34d8f3227b8b452bbcc472915e5896a1 model_error {'error': 'ConnectionError'}
+INFO 34d8f3227b8b452bbcc472915e5896a1 retry {'attempt': 1, 'delay_seconds': 0.01}
+INFO 34d8f3227b8b452bbcc472915e5896a1 model_start {'attempt': 2}
+INFO 34d8f3227b8b452bbcc472915e5896a1 first_token {'ttft_ms': 11.627}
+INFO 34d8f3227b8b452bbcc472915e5896a1 token {'characters': 9}
+INFO 34d8f3227b8b452bbcc472915e5896a1 completed {'output_tokens': 1, 'steps': 1}
+INFO c8a6ae9ceef34ea5b701751fb9fa6826 model_pipeline_start {'attempt': 1}
+INFO c8a6ae9ceef34ea5b701751fb9fa6826 failed {'reason': 'TimeoutError'}
+INJECTED step_limit: Step limit exceeded
+INJECTED input_budget: Input token budget exceeded
+INJECTED output_budget: Output token budget exceeded
+INJECTED quarantine: Quarantined: non-text model output
+INJECTED retry: Recovered
+INJECTED timeout: timeout fired

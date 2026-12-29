@@ -1,0 +1,24 @@
+{
+  "run_id": "0199cf3c53794aa8a40b018268642996",
+  "kind": "guardrail_quarantine",
+  "status": "failed",
+  "ttft_ms": null,
+  "total_ms": 1.2069999938830733,
+  "events": [
+    {
+      "event": "model_start",
+      "elapsed_ms": 0.164,
+      "attempt": 1
+    },
+    {
+      "event": "model_error",
+      "elapsed_ms": 0.686,
+      "error": "ValueError"
+    },
+    {
+      "event": "failed",
+      "elapsed_ms": 0.89,
+      "reason": "Quarantined: non-text model output"
+    }
+  ]
+}

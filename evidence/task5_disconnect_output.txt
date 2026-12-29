@@ -1,0 +1,31 @@
+Received first token; closing HTTP connection: ed26b760d8a642fbb2cdf3c6bd3c0d94
+{
+  "run_id": "ed26b760d8a642fbb2cdf3c6bd3c0d94",
+  "kind": "sse",
+  "status": "cancelled",
+  "ttft_ms": 931.9774999748915,
+  "total_ms": 934.7498000133783,
+  "events": [
+    {
+      "event": "model_pipeline_start",
+      "elapsed_ms": 2.678,
+      "attempt": 1
+    },
+    {
+      "event": "first_token",
+      "elapsed_ms": 931.993,
+      "ttft_ms": 931.977
+    },
+    {
+      "event": "token",
+      "elapsed_ms": 932.007,
+      "characters": 9
+    },
+    {
+      "event": "cancelled",
+      "elapsed_ms": 934.414,
+      "reason": "client_or_consumer_disconnected"
+    }
+  ]
+}
+DISCONNECT CANCELLATION VERIFIED
